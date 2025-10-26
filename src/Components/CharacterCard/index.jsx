@@ -1,33 +1,55 @@
 import {styled} from 'styled-components';
-import React from 'react';
-
+import * as GlobalStyle from '../GlobalComponents';
+import Status from '../StatusStyle';
 const CharacterCard = ({ character }) => {
   return (
 
     <Card>
-     <h1>{character.name}</h1>
-     <h3>{character.status}</h3>
+      <TextArea>
+     <GlobalStyle.H3>{character.name}</GlobalStyle.H3>
+     <Status
+     character={character}
+     />
+     </TextArea>
       <Image src={character.image} alt={character.name} />
     </Card>
         )}
+
 export default CharacterCard;
 
+
+const TextArea = styled.div`
+   width: 90%;
+   margin:5px;
+  display: flex;
+ justify-content:space-between;
+  align-items: center;
+  gap:0px;
+  `
 const Card = styled.div`
-    width: 15rem;
-    height: 20rem;
+    width: 300px;
+    height: 400px;
+    background-color: #565656;
     border: 5px solid #07F60F;
+    transition: all 0.20s;
+    cursor: pointer;
     border-radius: 10px;
     display: flex;  
     flex-direction: column;
     justify-content: center;
     align-items: center;    
-    margin: 3rem;
+    margin: 10px;
     box-shadow:0 0 15px rgba(0, 255, 0, 0.7), 
                 0 0 5px rgba(0, 255, 0, 0.5); 
+                &:hover {
+    box-shadow: 0 0 25px rgba(0, 255, 0, 1), 
+                0 0 10px rgba(0, 255, 0, 0.8);
+  
+    transform: scale(1.05); }
   `
   const Image = styled.img`
     width: 90%;
-    height: 10rem;
+    
     border-radius: 5px;  
   `
 
