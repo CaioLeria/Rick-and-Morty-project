@@ -1,6 +1,6 @@
 import * as GlobalStyles from '../GlobalComponents';
 import {styled} from 'styled-components';
-import React from 'react';
+
 const Status = ({character}) => {
   const statusColor = GlobalStyles.StatusColor[character.status.toLowerCase()];
  return (

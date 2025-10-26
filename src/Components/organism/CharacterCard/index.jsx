@@ -1,10 +1,10 @@
 import {styled} from 'styled-components';
-import * as GlobalStyle from '../GlobalComponents';
-import Status from '../StatusStyle';
-const CharacterCard = ({ character }) => {
+import * as GlobalStyle from '../../atoms/GlobalComponents';
+import Status from '../../atoms/StatusStyle';
+const CharacterCard = ({ character, onClick }) => {
   return (
 
-    <Card>
+    <Card onClick={onClick}> 
       <TextArea>
      <GlobalStyle.H3>{character.name}</GlobalStyle.H3>
      <Status
@@ -19,7 +19,7 @@ export default CharacterCard;
 
 
 const TextArea = styled.div`
-   width: 90%;
+   width: 88%;
    margin:5px;
   display: flex;
  justify-content:space-between;
