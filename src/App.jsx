@@ -1,22 +1,33 @@
-import CharacterList from './Pages/CharacterList.jsx' 
-import { GlobalStyle } from './Components/atoms/GlobalComponents' 
-import Footer from './Components/molecules/Footer' 
-import Header from './Components/molecules/Header' 
-import { BrowserRouter } from 'react-router-dom'
+import CharacterList from './Pages/CharacterList.jsx';
+import { GlobalStyle } from './Components/atoms/GlobalComponents';
+import Footer from './Components/molecules/Footer';
+import Header from './Components/molecules/Header';
+import CharacterModal from './Pages/CharacterModal.jsx';
+
+import { BrowserRouter, Routes, Route } from 'react-router-dom';
+
 function App() {
 
-  return (
+    return (
     
-    <>
     <BrowserRouter> 
       <GlobalStyle/>
       <Header/>
-      <CharacterList/>
-      <Footer/>
+      <Routes>
+        
+        <Route path="/" element={<CharacterList/>} />
+        <Route path="/character/:id" element={
+          <>
+            <CharacterList/>
+            <CharacterModal isRerouted={true} /> 
+          </>
+        } />
+
+      </Routes>
+
+      <Footer/> 
     </BrowserRouter>
-      
-    </>
   )
 }
 
-export default App
+export default App;

@@ -19,7 +19,7 @@ export const GET_CHARACTERS = gql`
 
 export const GET_CHARACTER_DETAILS = gql`
   query GetCharacterDetails($id: ID!) {
-    characters(id: $id) {
+    character(id: $id) {
       id
       name
       image

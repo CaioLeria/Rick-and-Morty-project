@@ -1,4 +1,4 @@
-import Footer from '../Components/atoms/FooterTextStyle';
+
 import * as GlobalStyle from '../Components/atoms/GlobalComponents';
 import CharacterCard from '../Components/organism/CharacterCard';
 import { GET_CHARACTERS } from '../Service/Queries';
@@ -6,23 +6,27 @@ import { useQuery } from '@apollo/client/react';
 import {styled} from 'styled-components';
 import { useNavigate } from 'react-router-dom';
 import { useEffect, useState, useCallback } from 'react';
-
+import CharacterModal from './CharacterModal.jsx';
 
 
 const CharacterList = () => {
   const navigate = useNavigate();
   const [isFetching, setIsFetching] = useState(false); 
+ 
+    const handleCardClick = (id) => {
+        navigate(`/character/${id}`);
+    };
 
-  const { loading, error, data, fetchMore } = useQuery(GET_CHARACTERS, {
+  const { error, data, fetchMore } = useQuery(GET_CHARACTERS, {
     variables: { page: 1 },
   });
 
   if (error) {
     console.error('Erro da API:', error);
     return (
-      <Container>
+      <div>
         <p>Error loading characters...</p>
-      </Container>
+      </div>
     );
   }
 
@@ -73,13 +77,6 @@ const CharacterList = () => {
     return () => window.removeEventListener('scroll', handleScroll);
   }, [handleLoadMore]);
 
-  
-  const handleCardClick = (id) => {
-    console.log("Navigating to character ID:", id);
-    //navigate(`/character/${id}`);
- };
-
-
   return (
     <GlobalStyle.Container>
     
@@ -94,7 +91,6 @@ const CharacterList = () => {
       {isFetching && nextPageIndex && (
         <LoadingIndicator>Loaging...</LoadingIndicator>
       )}
-
     </GlobalStyle.Container>
   );
 };

@@ -14,9 +14,7 @@ const CharacterCard = ({ character, onClick }) => {
       <Image src={character.image} alt={character.name} />
     </Card>
         )}
-
 export default CharacterCard;
-
 
 const TextArea = styled.div`
    width: 88%;
