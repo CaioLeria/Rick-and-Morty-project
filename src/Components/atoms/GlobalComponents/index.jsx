@@ -25,22 +25,24 @@ export const Container = styled.div`
     export const Label = styled.label`
    color: #07F60F;
    font-size: 2.375rem;
+   font-weight:bold;
    `
   export const StatusColor = {
     alive: '#07F60F',
     dead: '#FF1F1F',
     unknown: '#D3F607',
 };
-export const GlobalStyle = createGlobalStyle`
-  * {
+export const GlobalStyle = createGlobalStyle` 
+* {
     box-sizing: border-box; 
-  }
+   
   body, html, #root {
     margin: 0;
     padding: 0;
     width: 100%;
     min-height: 100vh;
-  }
+    font-family:"Parkinsans", sans-serif;
+    }
   a{
     text-decoration: none;
     color: #ffffff;

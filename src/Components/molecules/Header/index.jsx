@@ -10,8 +10,9 @@ const Header = () => {return (
 export default Header;
 
 const HeaderContainer = styled.div `
-background-color: #000000;
+background-color: #2C2C2C;
 padding: 20px;
 text-align: center;
+border-bottom: solid;
 `
 

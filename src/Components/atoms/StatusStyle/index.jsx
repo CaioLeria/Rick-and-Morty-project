@@ -3,9 +3,10 @@ import {styled} from 'styled-components';
 
 const Status = ({character}) => {
   const statusColor = GlobalStyles.StatusColor[character.status.toLowerCase()];
+  
  return (
     <StatusText $statusColor={statusColor}>
-      {character.status}
+      { character.status.toUpperCase()}
     </StatusText>
   );
 };

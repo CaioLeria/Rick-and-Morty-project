@@ -6,7 +6,6 @@ import { useQuery } from '@apollo/client/react';
 import {styled} from 'styled-components';
 import { useNavigate } from 'react-router-dom';
 import { useEffect, useState, useCallback } from 'react';
-import CharacterModal from './CharacterModal.jsx';
 
 
 const CharacterList = () => {
@@ -89,7 +88,7 @@ const CharacterList = () => {
       ))}
 
       {isFetching && nextPageIndex && (
-        <LoadingIndicator>Loaging...</LoadingIndicator>
+        <LoadingIndicator>Loading...</LoadingIndicator>
       )}
     </GlobalStyle.Container>
   );

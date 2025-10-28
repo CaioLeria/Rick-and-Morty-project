@@ -34,22 +34,22 @@ const CharacterDetailBox = ({ character, onClick }) => {
 export default CharacterDetailBox;
 
 const DetailBox = styled.div`
-  width: 50rem;
+  width: 50 rem;
   height: auto;
   padding: 2rem;
   background-color: #565656;
-   position: fixed;
+  position: fixed;
   top: 0;
   left: 30;
   z-index: 1000;
-  margin-top: 8rem;
+  margin-top: 2rem;
 
 `;
 const ContentArea = styled.div`
   display: flex;
   justify-content: space-between;
   gap: 2rem;
-  margin-top: 2rem;
+  margin-top: rem;
 `;
 const Content = styled.div`
   display: flex;

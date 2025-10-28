@@ -19,14 +19,14 @@ export default CharacterCard;
 const TextArea = styled.div`
    width: 88%;
    margin:5px;
-  display: flex;
- justify-content:space-between;
-  align-items: center;
+   display: flex;
+   justify-content:space-between;
+   align-items: center;
   gap:0px;
   `
 const Card = styled.div`
-    width: 300px;
-    height: 400px;
+    width: 25rem;
+    height: 28rem;
     background-color: #565656;
     border: 5px solid #07F60F;
     transition: all 0.20s;
@@ -36,7 +36,8 @@ const Card = styled.div`
     flex-direction: column;
     justify-content: center;
     align-items: center;    
-    margin: 10px;
+    margin: 2rem 2rem;
+
     box-shadow:0 0 15px rgba(0, 255, 0, 0.7), 
                 0 0 5px rgba(0, 255, 0, 0.5); 
                 &:hover {

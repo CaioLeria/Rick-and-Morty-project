@@ -27,7 +27,7 @@ const CharacterDetails = () => {
     );
 
     }
-    if (loading) return <div><p>Carregando detalhes do personagem...</p></div>;   
+    if (loading) return <div><p>Loading characters info</p></div>;   
     
     const character = data?.character;
 
