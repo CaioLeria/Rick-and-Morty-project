@@ -1,31 +1,30 @@
-
 import * as GlobalStyle from '../Components/atoms/GlobalComponents';
-import CharacterCard from '../Components/organism/CharacterCard';
+import CharacterCard from '../Components/organisms/CharacterCard';
 import { GET_CHARACTERS } from '../Service/Queries';
-import { useQuery } from '@apollo/client/react';
-import {styled} from 'styled-components';
+import { useQuery } from '@apollo/client/react'; 
+import styled from 'styled-components';
 import { useNavigate } from 'react-router-dom';
 import { useEffect, useState, useCallback } from 'react';
-
 
 const CharacterList = () => {
   const navigate = useNavigate();
   const [isFetching, setIsFetching] = useState(false); 
  
-    const handleCardClick = (id) => {
-        navigate(`/character/${id}`);
-    };
+  const handleCardClick = (id) => {
+    navigate(`/character/${id}`);
+  };
 
   const { error, data, fetchMore } = useQuery(GET_CHARACTERS, {
     variables: { page: 1 },
   });
 
+  
   if (error) {
     console.error('Erro da API:', error);
     return (
-      <div>
-        <p>Error loading characters...</p>
-      </div>
+      <GlobalStyle.Container>
+        <p>Oops we couldn't load the characters...</p>
+      </GlobalStyle.Container>
     );
   }
 
@@ -55,7 +54,7 @@ const CharacterList = () => {
         };
       },
     }).catch(e => {
-      console.error("Fail to load data", e);
+      console.error("Fail to load more data", e);
       setIsFetching(false);
     });
   }, [nextPageIndex, isFetching, fetchMore]);
@@ -78,7 +77,6 @@ const CharacterList = () => {
 
   return (
     <GlobalStyle.Container>
-    
       {characters.map((char) => (
         <CharacterCard 
           key={char.id} 
@@ -86,7 +84,6 @@ const CharacterList = () => {
           onClick={() => handleCardClick(char.id)} 
         />
       ))}
-
       {isFetching && nextPageIndex && (
         <LoadingIndicator>Loading...</LoadingIndicator>
       )}
@@ -99,7 +96,7 @@ export default CharacterList;
 const LoadingIndicator = styled.div`
   width: 100%;
   text-align: center;
-  padding: 20px 0;
+  padding: 2rem 0;
   color: #07F60F;
   font-size: 1.2rem;
   font-weight: bold;

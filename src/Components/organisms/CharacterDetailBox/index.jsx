@@ -1,4 +1,3 @@
-import React from 'react';
 import styled from 'styled-components';
 import * as GlobalStyle from '../../atoms/GlobalComponents';
 import BackButton from '../../atoms/BackButton';
@@ -45,6 +44,7 @@ const DetailBox = styled.div`
   margin-top: 2rem;
 @media (min-width:768px) {
   width: 50rem;
+
 }
 `;
 const ContentArea = styled.div`
@@ -77,7 +77,7 @@ const ImageContent = styled.div`
 const Image = styled.img`
   width: 8rem;
   height: auto;
-  border-radius: 8px;
+  border-radius: 0.4rem;
 @media (min-width:768px) {
   width: 100%;
   flex-direction: row;

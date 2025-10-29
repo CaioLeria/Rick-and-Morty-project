@@ -1,10 +1,9 @@
 
 import { GET_CHARACTER_DETAILS } from '../Service/Queries';
 import { useQuery } from '@apollo/client/react';
-import {styled} from 'styled-components';
+import styled from 'styled-components';
 import { useNavigate, useParams } from 'react-router-dom';
-
-import CharacterDetailBox from '../Components/organism/characterDetailBox';
+import CharacterDetailBox from '../Components/organisms/characterDetailBox';
 
 const CharacterDetails = () => {
 
@@ -24,9 +23,8 @@ const CharacterDetails = () => {
       <div>
         <p>Error loading characters episodes...</p>
       </div>
-    );
-
-    }
+    );}
+    
     if (loading) return <div><p>Loading characters info</p></div>;   
     
     const character = data?.character;
@@ -44,13 +42,13 @@ const CharacterDetails = () => {
 export default CharacterDetails;
 
 const ModalContainer = styled.div`
-  width: 100vw;
+  width: 100%;
   height: 100vh;
   background-color: rgba(0, 0, 0, 0.70);
   display: flex;
   justify-content: center;
   align-items: center;
- position: fixed; 
+  position: fixed; 
   top: 0;        
   left: 0;         
   z-index: 9999;

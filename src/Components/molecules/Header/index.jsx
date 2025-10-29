@@ -11,7 +11,7 @@ export default Header;
 
 const HeaderContainer = styled.div `
 background-color: #2C2C2C;
-padding: 20px;
+padding: 2rem;
 text-align: center;
 border-bottom: solid;
 `

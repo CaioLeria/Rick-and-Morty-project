@@ -1,6 +1,7 @@
-import {styled} from 'styled-components';
+import styled from 'styled-components';
 import * as GlobalStyle from '../../atoms/GlobalComponents';
 import Status from '../../atoms/StatusStyle';
+
 const CharacterCard = ({ character, onClick }) => {
   return (
 
@@ -23,16 +24,15 @@ const TextArea = styled.div`
    display: flex;
    justify-content:space-between;
    align-items: center;
-  gap:0px;
   `
 const Card = styled.div`
     width: 15rem;
     height: 20rem;
     background-color: #565656;
-    border: 5px solid #07F60F;
+    border: 0.2rem solid #07F60F;
     transition: all 0.20s;
     cursor: pointer;
-    border-radius: 10px;
+    border-radius: 1rem;
     display: flex;  
     flex-direction: column;
     justify-content: center;
@@ -53,7 +53,7 @@ const Card = styled.div`
   `
   const Image = styled.img`
     width: 90%;
-    border-radius: 5px;  
+    border-radius: 0.2rem;  
     @media (min-width: 768px) {
       width:90%;
     }

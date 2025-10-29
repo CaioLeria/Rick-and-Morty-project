@@ -1,4 +1,4 @@
-import {styled} from 'styled-components';
+import styled from 'styled-components';
 
 const EpisodesBox = ({ character }) => {
   if (!character || !character.episode || character.episode.length === 0) {
@@ -25,11 +25,11 @@ export default EpisodesBox;
 
 const Box = styled.div`
   background-color: #2C2C2C;
-  border-radius: 2px;
+  border-radius: 0.25rem;
   padding: 1rem;
   width: 15rem;
   height: 15rem;
-  border: 2px solid #D3F607;
+  border: 0.25rem solid #D3F607;
   overflow-y: auto;
   @media (min-width: 768px) {
     width: 25rem;

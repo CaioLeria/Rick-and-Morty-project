@@ -1,5 +1,5 @@
 import * as GlobalStyles from '../GlobalComponents';
-import {styled} from 'styled-components';
+import styled from 'styled-components';
 
 const Status = ({character}) => {
   const statusColor = GlobalStyles.StatusColor[character.status.toLowerCase()];
@@ -13,7 +13,7 @@ const Status = ({character}) => {
 
 export default Status;
 
-const StatusText = styled.span `
+const StatusText = styled.div `
     font-size: 1rem;
     font-weight: lighter;
     color: ${(props) => props.$statusColor};

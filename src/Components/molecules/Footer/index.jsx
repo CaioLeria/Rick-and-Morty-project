@@ -1,5 +1,5 @@
 import FooterStyledText from '../../atoms/FooterTextStyle';
-import {styled} from 'styled-components';
+import styled from 'styled-components';
 
 const Footer = () => {
   return (

@@ -1,6 +1,5 @@
 
-import {styled} from 'styled-components';
-import { GlobalStyle } from '../GlobalComponents';
+import styled from 'styled-components';
 
 const Footer = (props) => {
   return (
@@ -25,7 +24,7 @@ const Footer = (props) => {
 
 const IconStyle = styled.img`
     color: #FFFFFF;
-    margin: 0 10px;
+    margin: 0 1rem;
     height: 1.2rem;
     width: 1.2rem
   `;    
