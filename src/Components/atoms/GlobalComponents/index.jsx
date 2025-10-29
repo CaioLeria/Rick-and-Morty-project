@@ -16,7 +16,10 @@ export const Container = styled.div`
    `
     export const H2 = styled.h2`
    color: #07F60F;
-   font-size:  1.5rem;
+   font-size:  1rem;
+   @media (min-width: 768px) {
+     font-size:  1.5rem;
+   }
    `
     export const H3 = styled.h3`
    color: #07F60F;
@@ -35,7 +38,7 @@ export const Container = styled.div`
 export const GlobalStyle = createGlobalStyle` 
 * {
     box-sizing: border-box; 
-   
+}
   body, html, #root {
     margin: 0;
     padding: 0;

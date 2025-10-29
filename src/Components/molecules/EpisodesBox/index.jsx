@@ -27,10 +27,14 @@ const Box = styled.div`
   background-color: #2C2C2C;
   border-radius: 2px;
   padding: 1rem;
-  width: 25rem;
-  height: 30rem;
+  width: 15rem;
+  height: 15rem;
   border: 2px solid #D3F607;
   overflow-y: auto;
+  @media (min-width: 768px) {
+    width: 25rem;
+    height: 30rem;
+  }
   `
 const EpisodeList = styled.ul`
   list-style-type: none;
@@ -40,6 +44,10 @@ const EpisodeList = styled.ul`
 const EpisodeName = styled.li`
     color: #D3F607;
     margin-bottom: 0.5rem;
+    font-size:0.8rem;
+    @media (min-width: 768px) {
+      font-size: 1rem;
+    }
     `
 
 

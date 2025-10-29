@@ -15,6 +15,7 @@ const Footer = (props) => {
  const TextArea = styled.div`
  display: flex;
  gap:5px;
+ 
  ` 
  const Link = styled.a`
     color: #FFFFFF;

@@ -18,15 +18,16 @@ export default CharacterCard;
 
 const TextArea = styled.div`
    width: 88%;
-   margin:5px;
+   margin:0.2rem;
+   margin-bottom: 1rem;
    display: flex;
    justify-content:space-between;
    align-items: center;
   gap:0px;
   `
 const Card = styled.div`
-    width: 25rem;
-    height: 28rem;
+    width: 15rem;
+    height: 20rem;
     background-color: #565656;
     border: 5px solid #07F60F;
     transition: all 0.20s;
@@ -37,7 +38,6 @@ const Card = styled.div`
     justify-content: center;
     align-items: center;    
     margin: 2rem 2rem;
-
     box-shadow:0 0 15px rgba(0, 255, 0, 0.7), 
                 0 0 5px rgba(0, 255, 0, 0.5); 
                 &:hover {
@@ -45,10 +45,17 @@ const Card = styled.div`
                 0 0 10px rgba(0, 255, 0, 0.8);
   
     transform: scale(1.05); }
+    @media (min-width: 768px) {
+      width: 25rem;
+     height: 28rem;
+     padding:1rem;
+    }
   `
   const Image = styled.img`
     width: 90%;
-    
     border-radius: 5px;  
+    @media (min-width: 768px) {
+      width:90%;
+    }
   `
 

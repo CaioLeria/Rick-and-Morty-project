@@ -16,10 +16,10 @@ const CharacterDetailBox = ({ character, onClick }) => {
     <DetailBox onClick={handleBoxClick}>
       <BackButton onClick={onClick}/>
       <ContentArea>
-        <Content>
+        <ImageContent>
           <GlobalStyle.H2>{character.name}</GlobalStyle.H2>
           <Image src={character.image} alt={character.name} />
-        </Content>
+        </ImageContent>
 
         <Content>
           <GlobalStyle.H2>Episodes</GlobalStyle.H2>
@@ -34,7 +34,7 @@ const CharacterDetailBox = ({ character, onClick }) => {
 export default CharacterDetailBox;
 
 const DetailBox = styled.div`
-  width: 50 rem;
+  width: 20rem;
   height: auto;
   padding: 2rem;
   background-color: #565656;
@@ -43,22 +43,43 @@ const DetailBox = styled.div`
   left: 30;
   z-index: 1000;
   margin-top: 2rem;
-
+@media (min-width:768px) {
+  width: 50rem;
+}
 `;
 const ContentArea = styled.div`
   display: flex;
+  flex-direction:column;
   justify-content: space-between;
   gap: 2rem;
-  margin-top: rem;
+  @media (min-width: 768px) {
+    flex-direction:row;
+  }
 `;
 const Content = styled.div`
   display: flex;
   flex-direction: column;
   align-items: center;
- 
+ @media (min-width:768px) {
+  width: 50rem;
+}`
+
+const ImageContent = styled.div`
+  display: flex;
+  flex-direction:column;
+  align-items: center;
+  justify-content: space-between;
+ @media (min-width:768px) {
+  width: 50rem;
+  justify-content: center;
+}
 `;
 const Image = styled.img`
-  max-width: 100%;
+  width: 8rem;
   height: auto;
   border-radius: 8px;
+@media (min-width:768px) {
+  width: 100%;
+  flex-direction: row;
+}
 `

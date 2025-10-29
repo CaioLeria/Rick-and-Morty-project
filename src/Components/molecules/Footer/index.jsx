@@ -34,8 +34,13 @@ const Footer = () => {
     align-items: center;
     justify-content: space-between;
     display: flex;
+    flex-direction:column;
     width: 100%;
     height: 8rem;
-    padding: 0 20px;
+    padding: 1rem 2rem;
+   @media (min-width: 768px) {
+      flex-direction: row;
+      margin-top: 0;
+    }
     `;
 
